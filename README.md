@@ -18,9 +18,15 @@ Artificial intelligence for Earth Sciences F2026 by [Mikhail Krinitskiy](https:/
 | Лекция 1  | 02.11.2026 | Постановка задачи и принцип обучения моделей ИИ              | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week01/Lect01/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-02-HSE-AI4GeoX-week01-Lect01) |
 | Лекция 2  | 02.11.2026 | Полный цикл решения задачи машинного обучения                | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week01/Lect02/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-02-HSE-AI4GeoX-week01-Lect02) |
 | Семинар 1 | 02.11.2026 | От метеорологических наблюдений к проверяемому прогнозу: прогнозирование временного ряда температуры на станции. | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week01/Seminar01/) |
-| Лекция 3  | 09.11.2026 |  | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week02/Lect03/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-09-HSE-AI4GeoX-week02-Lect03) |
-| Лекция 4  | 09.11.2026 |  | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week02/Lect04/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-09-HSE-AI4GeoX-week02-Lect04) |
-| Семинар 2 | 09.11.2026 |  | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week02/Seminar/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-09-HSE-AI4GeoX-week02-Seminar02) |
+| Лекция 3  | 09.11.2026 |                                                              | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week02/Lect03/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-09-HSE-AI4GeoX-week02-Lect03) |
+| Лекция 4  | 09.11.2026 |                                                              | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week02/Lect04/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-09-HSE-AI4GeoX-week02-Lect04) |
+| Семинар 2 | 09.11.2026 |                                                              | [материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2025/tree/main/week02/Seminar/)<br />[Видеозапись](https://ml4es.ru/links/2026-11-09-HSE-AI4GeoX-week02-Seminar02) |
+| Лекция 5  | 16.11.2026 | Стохастическая оптимизация функции потерь глубоких искусственных нейронных сетей. | [Видеозапись](https://ml4es.ru/links/2026-11-23-HSE-AI4GeoX-week03-Lect05) |
+| Лекция 6  | 16.11.2026 | Стохастическая оптимизация функции потерь глубоких искусственных нейронных сетей - продолжение. | [Видеозапись](https://ml4es.ru/links/2026-11-23-HSE-AI4GeoX-week03-Lect06) |
+| Семинар 3 | 16.11.2026 | Свойства методов оптимизации на примере задачи прогноза временного ряда метеопараметров на станции Jena с использованием MLP | [Видеозапись](https://ml4es.ru/links/2026-11-23-HSE-AI4GeoX-week02-Seminar03) |
+| Лекция 7  | 23.11.2026 | Нейросетевые методы обработки временных рядов. Рекуррентные сети. RNN, LSTM |                                                              |
+| Лекция 8  | 23.11.2026 | Нейросетевые методы обработки временных рядов. Рекуррентные сети. GRU, BiLSTM |                                                              |
+| Семинар 4 | 23.11.2026 | Свойства рекуррентных нейросетевых решений на примере задачи прогноза временного ряда метеорологических измерений. |                                                              |
 
 
 
