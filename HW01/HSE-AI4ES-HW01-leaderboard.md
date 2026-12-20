@@ -6,9 +6,9 @@
 
 | Name | Note | Score | Weighted<br>score | Final<br>score |
 | --- | --- | ---: | ---: | ---: |
+| Нагуманова Мария | Сдано 05.12.2026 | [99](./HSE-AI4ES-HW01-score-breakdown.md) | 99 | 99 |
 | Дубинина Василиса | Сдано 06.12.2026 | [96](./HSE-AI4ES-HW01-score-breakdown.md) | 96 | 96 |
 | Капустин Егор | Сдано 27.11.2026 | [94](./HSE-AI4ES-HW01-score-breakdown.md) | 94 | 94 |
 | Головкова Зоя | Сдано 07.12.2026 | [89](./HSE-AI4ES-HW01-score-breakdown.md) | 89 | 89 |
-| Нагуманова Мария |  |  |  |  |
 | Евсеева Олеся |  |  |  |  |
 | Оськин Максим |  |  |  |  |
