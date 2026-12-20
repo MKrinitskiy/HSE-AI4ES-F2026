@@ -8,7 +8,11 @@ Artificial intelligence for Earth Sciences F2026 by [Mikhail Krinitskiy](https:/
 
 [Правила распространения источников](./resources_policy.md)<br />
 
+## Результаты за I и II модули
 
+[Сводная таблица достижений](./leaderboard_1semester.md)
+
+За два домашних задания можно набрать до **200 баллов**. Каждое задание оценивается по 100-балльной шкале и имеет вес 1.
 
 -------
 
@@ -27,11 +31,12 @@ Artificial intelligence for Earth Sciences F2026 by [Mikhail Krinitskiy](https:/
 | Лекция 7  | 23.11.2026 | Нейросетевые методы обработки временных рядов. Рекуррентные сети. RNN, LSTM |                                                              |
 | Лекция 8  | 23.11.2026 | Нейросетевые методы обработки временных рядов. Рекуррентные сети. GRU, BiLSTM |                                                              |
 | Семинар 4 | 23.11.2026 | Свойства рекуррентных нейросетевых решений на примере задачи прогноза временного ряда метеорологических измерений. |                                                              |
-| ДЗ №1     | 23.11.2026 | Обработка временныз рядов: сравнение параметрических моделей (MLP, LSTM, GRU, BiLSTM) | [Условие](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/HW01/) |
+| ДЗ №1     | 23.11.2026 | Обработка временных рядов: сравнение параметрических моделей (MLP, LSTM, GRU, BiLSTM) | [Условие](./HW01/HSE-AI4ES-HW01.ipynb)<br />[Таблица достижений](./HW01/HSE-AI4ES-HW01-leaderboard.md) |
 | Лекция 9  | 07.12.2026 | Обработка пространственно распределенных данных. Сверточные сети (CNN). | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Lect09)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
 | Лекция 10 | 07.12.2026 | Обработка пространственно распределенных данных. Сверточные сети (CNN). | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Lect10)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
 | Семинар 5 | 07.12.2026 | Задача классификации сцен Sentinel-2: сравнение логистической регрессии, MLP и CNN. | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Seminar05)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
 | ДЗ №2     | 07.12.2026 | Обработка пространственно распределенных данных: сравнение параметрических моделей (LR, MLP, CNN) | [Условие](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/HW02/) |
+| **Итоги I и II модулей** | | Баллы за ДЗ № 1 и № 2 | [Сводная таблица](./leaderboard_1semester.md) |
 
 
 
