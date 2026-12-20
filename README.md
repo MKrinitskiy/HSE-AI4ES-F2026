@@ -10,9 +10,11 @@ Artificial intelligence for Earth Sciences F2026 by [Mikhail Krinitskiy](https:/
 
 ## Результаты за I и II модули
 
-[Сводная таблица достижений](./leaderboard_1semester.md)
+[Сводная таблица баллов, допусков и зачётов](./leaderboard_1semester.md)
 
 За два домашних задания можно набрать до **200 баллов**. Каждое задание оценивается по 100-балльной шкале и имеет вес 1.
+
+Для допуска к зачёту нужно набрать не менее **50 баллов** (25 % от максимума), для автоматического зачёта — не менее **150 баллов** (75 %).
 
 -------
 
@@ -36,7 +38,7 @@ Artificial intelligence for Earth Sciences F2026 by [Mikhail Krinitskiy](https:/
 | Лекция 10 | 07.12.2026 | Обработка пространственно распределенных данных. Сверточные сети (CNN). | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Lect10)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
 | Семинар 5 | 07.12.2026 | Задача классификации сцен Sentinel-2: сравнение логистической регрессии, MLP и CNN. | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Seminar05)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
 | ДЗ №2     | 07.12.2026 | Обработка пространственно распределенных данных: сравнение параметрических моделей (LR, MLP, CNN) | [Условие](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/HW02/) |
-| **Итоги I и II модулей** | | Баллы за ДЗ № 1 и № 2 | [Сводная таблица](./leaderboard_1semester.md) |
+| **Итоги I и II модулей** | | Баллы за ДЗ № 1 и № 2, допуск к зачёту и автозачёт | [Сводная таблица](./leaderboard_1semester.md) |
 
 
 
