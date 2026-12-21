@@ -7,4 +7,5 @@
 | Name | Note | Score | Weighted<br>score | Final<br>score |
 | --- | --- | ---: | ---: | ---: |
 | Капустин Егор | Сдано 09.12.2026 | [98](./HSE-AI4ES-HW02-score-breakdown.md) | 98 | 98 |
+| Нагуманова Мария | Сдано 14.12.2026 | [97](./HSE-AI4ES-HW02-score-breakdown.md) | 97 | 97 |
 | Дубинина Василиса | Сдано 14.12.2026 | [91](./HSE-AI4ES-HW02-score-breakdown.md) | 91 | 91 |
