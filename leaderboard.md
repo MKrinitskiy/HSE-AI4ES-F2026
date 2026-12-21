@@ -10,6 +10,7 @@
 | Капустин Егор | [94](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [98](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
 | Нагуманова Мария | [99](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [97](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
 | Оськин Максим | [97](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [97](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
+| Широкова Мария | — | [53,37](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
 
 Нажмите на балл, чтобы увидеть оценки по пунктам. Прочерк означает, что результат пока не опубликован.
 
