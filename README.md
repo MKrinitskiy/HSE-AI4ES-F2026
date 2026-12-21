@@ -37,7 +37,7 @@ Artificial intelligence for Earth Sciences F2026 by [Mikhail Krinitskiy](https:/
 | Лекция 9  | 07.12.2026 | Обработка пространственно распределенных данных. Сверточные сети (CNN). | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Lect09)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
 | Лекция 10 | 07.12.2026 | Обработка пространственно распределенных данных. Сверточные сети (CNN). | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Lect10)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
 | Семинар 5 | 07.12.2026 | Задача классификации сцен Sentinel-2: сравнение логистической регрессии, MLP и CNN. | [Видеозапись](https://ml4es.ru/links/2026-12-07-HSE-AI4GeoX-week05-Seminar05)<br />[Материалы](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/week05/) |
-| ДЗ №2     | 07.12.2026 | Обработка пространственно распределенных данных: сравнение параметрических моделей (LR, MLP, CNN) | [Условие](https://github.com/MKrinitskiy/HSE-AI4ES-F2026/tree/main/HW02/) |
+| ДЗ №2     | 07.12.2026 | Обработка пространственно распределенных данных: сравнение параметрических моделей (LR, MLP, CNN) | [Условие](./HW02/HSE-AI4ES-HW02.ipynb)<br />[Таблица достижений](./HW02/HSE-AI4ES-HW02-leaderboard.md) |
 | **Итоги I и II модулей** | | Баллы за ДЗ № 1 и № 2, допуск к зачёту и автозачёт | [Сводная таблица](./leaderboard_1semester.md) |
 
 
