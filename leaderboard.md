@@ -6,7 +6,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | Головкова Зоя | [89](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [53,98](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
 | Дубинина Василиса | [96](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [91](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
-| Евсеева Олеся | [89](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | — | — | — | — | — |
+| Евсеева Олеся | [89](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [54,59](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
 | Капустин Егор | [94](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [98](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
 | Нагуманова Мария | [99](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [97](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
 | Оськин Максим | [97](./HW01/HSE-AI4ES-HW01-score-breakdown.md) | [97](./HW02/HSE-AI4ES-HW02-score-breakdown.md) | — | — | — | — |
